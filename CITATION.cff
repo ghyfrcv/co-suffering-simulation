@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Simulation code for Relational Tension, Affective Mass, and the Structural Consequences of Blocked Circulation: Foundations of the Theory of Co-Suffering"
+type: software
+authors:
+  - family-names: Fujita
+    given-names: Masahiro
+    affiliation: Kansai University
+    orcid: "https://orcid.org/0000-0003-1681-8221"
+version: "2.0.0"
+date-released: "2026-12-18"
+license: MIT
+keywords:
+  - agent-based model
+  - affective mass
+  - relational tension
+  - resilience

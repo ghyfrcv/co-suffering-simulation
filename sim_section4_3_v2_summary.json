@@ -1,0 +1,146 @@
+{
+  "Moderate Load": {
+    "duality (main)": {
+      "corr_freq": -0.967,
+      "corr_recovery": 0.998,
+      "mean_recovery": 12.54
+    },
+    "independent (main)": {
+      "corr_freq": -0.996,
+      "corr_recovery": -0.904,
+      "mean_recovery": 12.63
+    },
+    "absorption coupled only": {
+      "corr_freq": -0.982,
+      "corr_recovery": -0.888,
+      "mean_recovery": 12.59
+    },
+    "release coupled only": {
+      "corr_freq": -0.975,
+      "corr_recovery": 0.997,
+      "mean_recovery": 12.56
+    },
+    "duality, decay 0.06": {
+      "corr_freq": -0.97,
+      "corr_recovery": 0.997,
+      "mean_recovery": 12.53
+    },
+    "independent, decay 0.06": {
+      "corr_freq": -0.999,
+      "corr_recovery": -0.9,
+      "mean_recovery": 12.62
+    },
+    "duality, beta 0.10": {
+      "corr_freq": -0.967,
+      "corr_recovery": 0.161,
+      "mean_recovery": 7.38
+    },
+    "duality, beta 0.30": {
+      "corr_freq": -0.965,
+      "corr_recovery": 0.982,
+      "mean_recovery": 8.68
+    },
+    "duality, beta 1.80": {
+      "corr_freq": -0.964,
+      "corr_recovery": 0.999,
+      "mean_recovery": 18.18
+    },
+    "duality, k_alpha 0.50": {
+      "corr_freq": -0.973,
+      "corr_recovery": 0.998,
+      "mean_recovery": 12.91
+    },
+    "duality, gamma loads": {
+      "corr_freq": -0.962,
+      "corr_recovery": 0.999,
+      "mean_recovery": 12.14
+    },
+    "independent, gamma loads": {
+      "corr_freq": -0.992,
+      "corr_recovery": -0.89,
+      "mean_recovery": 12.18
+    },
+    "duality, absolute release": {
+      "corr_freq": -0.94,
+      "corr_recovery": 0.995,
+      "mean_recovery": 13.75
+    },
+    "independent, absolute release": {
+      "corr_freq": -0.935,
+      "corr_recovery": 1.0,
+      "mean_recovery": 13.26
+    }
+  },
+  "High Load": {
+    "duality (main)": {
+      "corr_freq": -0.974,
+      "corr_recovery": 0.998,
+      "mean_recovery": 12.93
+    },
+    "independent (main)": {
+      "corr_freq": -0.995,
+      "corr_recovery": -0.91,
+      "mean_recovery": 13.05
+    },
+    "absorption coupled only": {
+      "corr_freq": -0.987,
+      "corr_recovery": -0.897,
+      "mean_recovery": 13.0
+    },
+    "release coupled only": {
+      "corr_freq": -0.984,
+      "corr_recovery": 0.994,
+      "mean_recovery": 12.96
+    },
+    "duality, decay 0.06": {
+      "corr_freq": -0.974,
+      "corr_recovery": 0.997,
+      "mean_recovery": 12.94
+    },
+    "independent, decay 0.06": {
+      "corr_freq": -0.997,
+      "corr_recovery": -0.905,
+      "mean_recovery": 13.04
+    },
+    "duality, beta 0.10": {
+      "corr_freq": -0.978,
+      "corr_recovery": -0.215,
+      "mean_recovery": 7.62
+    },
+    "duality, beta 0.30": {
+      "corr_freq": -0.975,
+      "corr_recovery": 0.972,
+      "mean_recovery": 8.96
+    },
+    "duality, beta 1.80": {
+      "corr_freq": -0.969,
+      "corr_recovery": 0.999,
+      "mean_recovery": 18.75
+    },
+    "duality, k_alpha 0.50": {
+      "corr_freq": -0.98,
+      "corr_recovery": 0.997,
+      "mean_recovery": 13.44
+    },
+    "duality, gamma loads": {
+      "corr_freq": -0.969,
+      "corr_recovery": 0.999,
+      "mean_recovery": 12.38
+    },
+    "independent, gamma loads": {
+      "corr_freq": -0.997,
+      "corr_recovery": -0.915,
+      "mean_recovery": 12.45
+    },
+    "duality, absolute release": {
+      "corr_freq": -0.938,
+      "corr_recovery": 0.995,
+      "mean_recovery": 14.16
+    },
+    "independent, absolute release": {
+      "corr_freq": -0.939,
+      "corr_recovery": 1.0,
+      "mean_recovery": 13.66
+    }
+  }
+}
