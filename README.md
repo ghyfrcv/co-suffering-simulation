@@ -55,6 +55,9 @@ Each specification is run for 500 periods across 30 trials under two load regime
 
 If you use this code, please cite the preprint and this archive. Citation metadata are provided in `CITATION.cff`.
 
+- **Preprint (SocArXiv)**: Fujita, M. (2026). *Relational Tension, Affective Mass, and the Structural Consequences of Blocked Circulation: Foundations of the Theory of Co-Suffering*. SocArXiv. https://doi.org/10.31235/osf.io/mbeps_v1
+- **Code & Data (Zenodo)**: https://doi.org/10.5281/zenodo.25386798
+
 ## License
 
 The code is released under the MIT License (see `LICENSE`). The figures and the summary output are released under CC BY 4.0.
