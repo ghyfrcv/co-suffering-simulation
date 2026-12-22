@@ -16,3 +16,15 @@ keywords:
   - affective mass
   - relational tension
   - resilience
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Fujita
+      given-names: Masahiro
+      affiliation: Kansai University
+      orcid: "https://orcid.org/0000-0003-1681-8221"
+  title: "Relational Tension, Affective Mass, and the Structural Consequences of Blocked Circulation: Foundations of the Theory of Co-Suffering"
+  journal: SocArXiv
+  year: 2026
+  doi: 10.31235/osf.io/mbeps_v1
+  url: "https://osf.io/preprints/socarxiv/mbeps_v1"
